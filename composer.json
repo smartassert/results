@@ -10,7 +10,7 @@
         "doctrine/doctrine-bundle": "^3",
         "doctrine/doctrine-migrations-bundle": "^4.0",
         "guzzlehttp/guzzle": "^7.4",
-        "smartassert/health-check-bundle": "^8.1",
+        "smartassert/health-check-bundle": "^9.0",
         "smartassert/users-security-bundle": "^12",
         "symfony/console": "8.2.*",
         "symfony/doctrine-messenger": "8.2.*",
